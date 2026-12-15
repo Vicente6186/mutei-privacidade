@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: site.title }}</title>
+<meta name="description" content="{{ page.description | default: site.description }}">
+<style>
+	:root { color-scheme: light dark; --texto: #1d2420; --fundo: #f6f4ee; --verde: #2b6955; --linha: #d9d5c9; }
+	@media (prefers-color-scheme: dark) {
+		:root { --texto: #e3e9e5; --fundo: #101714; --verde: #7cc4a8; --linha: #2a3530; }
+	}
+	body { margin: 0; background: var(--fundo); color: var(--texto); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+	main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+	h1 { font-size: 1.9rem; line-height: 1.25; color: var(--verde); margin: 0 0 0.5rem; }
+	h2 { font-size: 1.3rem; margin: 2.25rem 0 0.5rem; padding-top: 1.25rem; border-top: 1px solid var(--linha); }
+	h3 { font-size: 1.05rem; margin: 1.5rem 0 0.25rem; }
+	a { color: var(--verde); }
+	ul { padding-left: 1.25rem; }
+	li { margin: 0.35rem 0; }
+</style>
+</head>
+<body>
+<main>
+{{ content }}
+</main>
+</body>
+</html>

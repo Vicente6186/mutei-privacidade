@@ -1,0 +1,5 @@
+lang: pt-BR
+title: Política de privacidade do Mutei
+description: O Mutei não coleta, não envia e não compartilha nenhum dado.
+exclude:
+  - README.md
